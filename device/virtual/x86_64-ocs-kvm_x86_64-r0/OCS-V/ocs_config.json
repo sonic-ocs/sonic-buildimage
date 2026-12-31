@@ -2,131 +2,131 @@
   "OCS_PORT": {
     "1A": {
       "label": "ingress_port1",
-      "config_status": "normal"
+      "state": "normal"
     },
     "2A": {
       "label": "ingress_port2",
-      "config_status": "normal"
+      "state": "normal"
     },
     "3A": {
       "label": "ingress_port3",
-      "config_status": "normal"
+      "state": "normal"
     },
     "4A": {
       "label": "ingress_port4",
-      "config_status": "normal"
+      "state": "normal"
     },
     "5A": {
       "label": "ingress_port5",
-      "config_status": "normal"
+      "state": "normal"
     },
     "6A": {
       "label": "ingress_port6",
-      "config_status": "normal"
+      "state": "normal"
     },
     "7A": {
       "label": "ingress_port7",
-      "config_status": "normal"
+      "state": "normal"
     },
     "8A": {
       "label": "ingress_port8",
-      "config_status": "normal"
+      "state": "normal"
     },
     "9A": {
       "label": "ingress_port9",
-      "config_status": "normal"
+      "state": "normal"
     },
     "10A": {
       "label": "ingress_port10",
-      "config_status": "normal"
+      "state": "normal"
     },
     "11A": {
       "label": "ingress_port11",
-      "config_status": "normal"
+      "state": "normal"
     },
     "12A": {
       "label": "ingress_port12",
-      "config_status": "normal"
+      "state": "normal"
     },
     "13A": {
       "label": "ingress_port13",
-      "config_status": "normal"
+      "state": "normal"
     },
     "14A": {
       "label": "ingress_port14",
-      "config_status": "normal"
+      "state": "normal"
     },
     "15A": {
       "label": "ingress_port15",
-      "config_status": "normal"
+      "state": "normal"
     },
     "16A": {
       "label": "ingress_port16",
-      "config_status": "normal"
+      "state": "normal"
     },
     "1B": {
       "label": "egress_port1",
-      "config_status": "normal"
+      "state": "normal"
     },
     "2B": {
       "label": "egress_port2",
-      "config_status": "normal"
+      "state": "normal"
     },
     "3B": {
       "label": "egress_port3",
-      "config_status": "normal"
+      "state": "normal"
     },
     "4B": {
       "label": "egress_port4",
-      "config_status": "normal"
+      "state": "normal"
     },
     "5B": {
       "label": "egress_port5",
-      "config_status": "normal"
+      "state": "normal"
     },
     "6B": {
       "label": "egress_port6",
-      "config_status": "normal"
+      "state": "normal"
     },
     "7B": {
       "label": "egress_port7",
-      "config_status": "normal"
+      "state": "normal"
     },
     "8B": {
       "label": "egress_port8",
-      "config_status": "normal"
+      "state": "normal"
     },
     "9B": {
       "label": "egress_port9",
-      "config_status": "normal"
+      "state": "normal"
     },
     "10B": {
       "label": "egress_port10",
-      "config_status": "normal"
+      "state": "normal"
     },
     "11B": {
       "label": "egress_port11",
-      "config_status": "normal"
+      "state": "normal"
     },
     "12B": {
       "label": "egress_port12",
-      "config_status": "normal"
+      "state": "normal"
     },
     "13B": {
       "label": "egress_port13",
-      "config_status": "normal"
+      "state": "normal"
     },
     "14B": {
       "label": "egress_port14",
-      "config_status": "normal"
+      "state": "normal"
     },
     "15B": {
       "label": "egress_port15",
-      "config_status": "normal"
+      "state": "normal"
     },
     "16B": {
       "label": "egress_port16",
-      "config_status": "normal"
+      "state": "normal"
     }
   },
   "OCS_CROSS_CONNECT": {

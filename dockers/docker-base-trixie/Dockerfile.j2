@@ -11,6 +11,13 @@ ENV DEBIAN_FRONTEND=noninteractive
 COPY ["dpkg_01_drop", "/etc/dpkg/dpkg.cfg.d/01_drop"]
 COPY ["sources.list.{{ CONFIGURED_ARCH }}", "/etc/apt/sources.list"]
 COPY ["files/apt/apt.conf.d/", "/etc/apt/apt.conf.d/"]
+
+RUN cat /etc/os-release
+RUN dpkg --print-architecture
+RUN cat /etc/apt/sources.list
+RUN apt update || true
+RUN apt-cache policy ca-certificates || true
+
 # Install certificates by disabling the peer verification
 RUN apt -o Acquire::https::Verify-Peer=false update && \
     apt -o Acquire::https::Verify-Peer=false install -y ca-certificates

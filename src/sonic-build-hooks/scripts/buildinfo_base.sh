@@ -72,7 +72,8 @@ get_url_version()
 {
     local package_url=$1
     set -o pipefail
-    /usr/bin/curl -Lfks --retry 5 $package_url | md5sum | cut -d' ' -f1
+    /usr/bin/curl -Lfks --retry 5 --retry-connrefused --retry-delay 2 \
+        --connect-timeout 30 --max-time 300 "$package_url" | md5sum | cut -d' ' -f1
 }
 
 check_if_url_exist()
